@@ -122,3 +122,8 @@ Here are some [examples of evidence reviews and audits](docs/Examples.md) create
 * [Limitations of AI4L](docs/Limitations.md) - What AI4L cannot do, and what to be cautious about
 * [Lessons Learned](docs/Lessons-Learned.md)- Our general findings working with models
 * [Contributing to AI4L](CONTRIBUTING.md) - How to improve the ER prompt
+
+
+## Staying up to date
+
+[CHANGELOG.md](CHANGELOG.md) lists what changed in each version of AI4L. Check it after you update your copy of the repository to see what is new.
