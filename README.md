@@ -122,3 +122,8 @@ Here are some [examples of evidence reviews and audits](docs/Examples.md) create
 * [Limitations of AI4L](docs/Limitations.md) - What AI4L cannot do, and what to be cautious about
 * [Lessons Learned](docs/Lessons-Learned.md)- Our general findings working with models
 * [Contributing to AI4L](CONTRIBUTING.md) - How to improve the ER prompt
+
+
+## Questions and feedback
+
+Have a question about AI4L, or found a problem? Please [open a GitHub issue](https://github.com/Ronak-Sharma-Simform/AI4L/issues) on this repository.
