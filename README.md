@@ -122,3 +122,8 @@ Here are some [examples of evidence reviews and audits](docs/Examples.md) create
 * [Limitations of AI4L](docs/Limitations.md) - What AI4L cannot do, and what to be cautious about
 * [Lessons Learned](docs/Lessons-Learned.md)- Our general findings working with models
 * [Contributing to AI4L](CONTRIBUTING.md) - How to improve the ER prompt
+
+
+## Reporting a problem
+
+If you run into a problem, please open an issue and include the steps to reproduce it.
