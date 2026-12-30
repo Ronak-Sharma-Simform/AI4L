@@ -1,0 +1,117 @@
+/* figmakit design tokens
+   Generated from 12 frames of Figma file 2YT53e5eGG6bc4Gq5GGLiT, page "Figma Basics".
+   Colours: one custom property per distinct solid fill colour, named --color-<hex>, where
+   <hex> is the six-digit hex value in lowercase and the value is the same colour in uppercase.
+   Text styles: one custom property per distinct text style, named --text-NN and sorted
+   by font family, size, weight, line height, letter spacing.
+   Each value lists those five in that order: family, size, weight, line height, letter spacing.
+   Letter spacing is in pixels, as Figma reports it for these frames. */
+
+:root {
+  /* solid fill colours */
+  --color-000000: #000000;
+  --color-00b8ed: #00B8ED;
+  --color-00dc11: #00DC11;
+  --color-040402: #040402;
+  --color-0acf83: #0ACF83;
+  --color-101010: #101010;
+  --color-156df6: #156DF6;
+  --color-161616: #161616;
+  --color-1abcfe: #1ABCFE;
+  --color-1d1710: #1D1710;
+  --color-222222: #222222;
+  --color-2eb67d: #2EB67D;
+  --color-34002f: #34002F;
+  --color-343434: #343434;
+  --color-36c5f0: #36C5F0;
+  --color-444444: #444444;
+  --color-45493c: #45493C;
+  --color-4950f5: #4950F5;
+  --color-4edbf5: #4EDBF5;
+  --color-585c4f: #585C4F;
+  --color-6248ff: #6248FF;
+  --color-686868: #686868;
+  --color-7c2dff: #7C2DFF;
+  --color-8a8a8a: #8A8A8A;
+  --color-93dcfb: #93DCFB;
+  --color-98eafd: #98EAFD;
+  --color-a259ff: #A259FF;
+  --color-a6af8d: #A6AF8D;
+  --color-cccccc: #CCCCCC;
+  --color-d0ffff: #D0FFFF;
+  --color-d5f89d: #D5F89D;
+  --color-d8d6d3: #D8D6D3;
+  --color-e01e5a: #E01E5A;
+  --color-e4e2df: #E4E2DF;
+  --color-ecb22e: #ECB22E;
+  --color-f1f0ee: #F1F0EE;
+  --color-f24e1e: #F24E1E;
+  --color-fefefe: #FEFEFE;
+  --color-ff00f4: #FF00F4;
+  --color-ff4848: #FF4848;
+  --color-ff7262: #FF7262;
+  --color-ff79ff: #FF79FF;
+  --color-ff8a48: #FF8A48;
+  --color-ffaaff: #FFAAFF;
+  --color-ffd7ff: #FFD7FF;
+  --color-ffdc00: #FFDC00;
+  --color-ffffff: #FFFFFF;
+
+  /* text styles */
+  --text-01: "ABC Diatype Expanded Unlicensed Trial" 17.714px 700 26.57px 1.417px;
+  --text-02: "Geist" 9.722px 400 13.889px 0px;
+  --text-03: "Geist" 9.88px 600 14.326px -0.694px;
+  --text-04: "Geist" 11.111px 400 16.667px 0px;
+  --text-05: "Geist" 12.5px 400 16.667px 0px;
+  --text-06: "Geist" 12.5px 500 16.667px 0px;
+  --text-07: "Geist" 13.886px 600 20.135px -0.976px;
+  --text-08: "Geist" 15.164px 500 21.663px 0px;
+  --text-09: "Geist" 16px 400 24px 0px;
+  --text-10: "Geist" 16px 500 24px 0px;
+  --text-11: "Geist" 16.175px 500 23.107px 0px;
+  --text-12: "Geist" 16.667px 400 23.333px -0.333px;
+  --text-13: "Geist" 18px 400 24px 0px;
+  --text-14: "Geist" 18px 500 24px 0px;
+  --text-15: "Geist" 20px 400 28px -0.2px;
+  --text-16: "Geist" 24px 400 33.6px -0.48px;
+  --text-17: "Geist" 27.778px 400 33.333px -0.556px;
+  --text-18: "Geist" 29.739px 500 47.074px 0px;
+  --text-19: "Geist" 36.242px 500 51.774px 0px;
+  --text-20: "Geist" 37.174px 400 50.392px 0px;
+  --text-21: "Geist" 48px 400 57.6px -1.44px;
+  --text-22: "Geist" 56px 400 67.2px -1.68px;
+  --text-23: "Geist" 124px 400 124px -2.48px;
+  --text-24: "Geist" 140px 400 140px -5.6px;
+  --text-25: "Geist Mono" 11px 500 18px -0.22px;
+  --text-26: "Geist Mono" 17px 500 20px -0.34px;
+  --text-27: "Geist Mono" 27.5px 500 45px -0.55px;
+  --text-28: "Helvetica Now Display" 10.628px 500 15.942px 0.85px;
+  --text-29: "Helvetica Now Display" 15.942px 400 22.319px -0.159px;
+  --text-30: "Helvetica Now Display" 68.055px 400 61.25px -2.042px;
+  --text-31: "Inter" 7.639px 400 12.5px 0px;
+  --text-32: "Kaftan Serif - Trial" 10.667px 400 10.667px -0.32px;
+  --text-33: "Kaftan Serif - Trial" 14.571px 400 14.571px -0.437px;
+  --text-34: "Kaftan Serif - Trial" 17.067px 400 20.48px -0.512px;
+  --text-35: "Kaftan Serif - Trial" 18.667px 400 18.667px -0.56px;
+  --text-36: "Kaftan Serif - Trial" 19.2px 400 23.04px -0.576px;
+  --text-37: "Kaftan Serif - Trial" 25.333px 400 25.333px -0.76px;
+  --text-38: "Kaftan Serif - Trial" 25.656px 400 25.656px -0.77px;
+  --text-39: "Kaftan Serif - Trial" 29.867px 400 29.867px -0.896px;
+  --text-40: "PP Writer" 4.667px 400 7px 0px;
+  --text-41: "PP Writer" 4.667px 700 7px 0.467px;
+  --text-42: "PP Writer" 5px 400 7.5px 0px;
+  --text-43: "PP Writer" 5.333px 400 7.467px 0px;
+  --text-44: "PP Writer" 6px 400 8.4px 0px;
+  --text-45: "PP Writer" 6.077px 400 8.507px 0px;
+  --text-46: "PP Writer" 8.533px 400 11.947px 0px;
+  --text-47: "PP Writer" 8.533px 400 12.8px 0px;
+  --text-48: "PP Writer" 8.533px 700 12.8px 0.853px;
+  --text-49: "PP Writer" 8.966px 400 13.448px 0px;
+  --text-50: "Relative" 8.333px 500 12.5px 0px;
+  --text-51: "Relative" 9.722px 500 13.889px 0px;
+  --text-52: "Relative" 11.111px 400 16.667px 0px;
+  --text-53: "Relative" 11.111px 500 16.667px 0px;
+  --text-54: "Relative" 11.302px 500 16.954px 0px;
+  --text-55: "Relative" 12.5px 500 17px 0px;
+  --text-56: "Relative" 26.726px 500 32.071px -0.535px;
+}

@@ -1,0 +1,497 @@
+{
+  "2609:30795": {
+    "name": "0.0 - Cover",
+    "nodeTypes": {
+      "FRAME": 97,
+      "GROUP": 1,
+      "INSTANCE": 19,
+      "RECTANGLE": 66,
+      "SLOT": 2,
+      "TEXT": 46,
+      "VECTOR": 5
+    },
+    "texts": [
+      "Free",
+      "Relume Figma Kit",
+      "Practice in a warmer light",
+      "aura is a hot yoga house in Bondi. We teach the roots of the practice, alignment, breath, observation, hands-on care  in rooms warmed to meet your body halfway. Stay long enough, and we'll teach you to teach.",
+      "Three ways through the same door.",
+      "Hot flow at 37 degrees. The warmth does half the work , muscles soften, joints open, and the practice deepens without force. All levels, always",
+      "Learn more",
+      "flow",
+      "Yoga & Breath",
+      "Slow flow and guided breathwork. The quietest hour of your week, and the one that follows you home. Learn to lower your temperature from the inside.",
+      "Learn more",
+      "Sauna & Plunge",
+      "Sauna, cold plunge and rest. Twenty minutes of heat, three of cold, and the long exhale in between. Bring nothing. Prove nothing",
+      "Learn more",
+      "CLASSES",
+      "Classes small enough to hear you exhale",
+      "Every class runs on a ratio of one teacher to twelve mats. In a warm room that matters, your alignment gets adjusted in the moment, your practice progresses week to week, and nobody spends an hour copying the person in front.",
+      "Available Classes",
+      "Begin quietly.",
+      "Two weeks of unlimited practice for $30. Arrive early, lie down, do nothing",
+      "Book a class",
+      "contact us",
+      "Practices",
+      "Studio",
+      "Schedule",
+      "Journal",
+      "Classes",
+      "Stay connected",
+      "your email",
+      "Subscribe",
+      "Practice in a warmer light",
+      "aura is a hot yoga house in Bondi. We teach the roots of the practice, alignment, breath, observation, hands-on care  in rooms warmed to meet your body halfway. Stay long enough, and we'll teach you to teach.",
+      "Three ways through the same door.",
+      "flow",
+      "Hot flow at 37 degrees. The warmth does half the work , muscles soften, joints open, and the practice deepens without force. All levels, always",
+      "Learn more",
+      "Yoga & Breath",
+      "Slow flow and guided breathwork. The quietest hour of your week, and the one that follows you home. Learn to lower your temperature from the inside.",
+      "Learn more",
+      "Sauna & Plunge",
+      "Sauna, cold plunge and rest. Twenty minutes of heat, three of cold, and the long exhale in between. Bring nothing. Prove nothing",
+      "Learn more",
+      "CLASSES",
+      "Classes small enough to hear you exhale",
+      "Every class runs on a ratio of one teacher to twelve mats. In a warm room that matters, your alignment gets adjusted in the moment, your practice progresses week to week, and nobody spends an hour copying the person in front.",
+      "Available Classes"
+    ],
+    "colors": {
+      "#101010": 2,
+      "#34002F": 1,
+      "#45493C": 7,
+      "#585C4F": 11,
+      "#98EAFD": 1,
+      "#A6AF8D": 11,
+      "#D5F89D": 1,
+      "#F1F0EE": 57,
+      "#FF79FF": 1,
+      "#FFFFFF": 39
+    }
+  },
+  "2609:30961": {
+    "name": "1.0 - What is Relume",
+    "nodeTypes": {
+      "BOOLEAN_OPERATION": 1,
+      "FRAME": 1,
+      "INSTANCE": 3,
+      "SLOT": 1,
+      "TEXT": 1,
+      "VECTOR": 1
+    },
+    "texts": [
+      "What is  \nRelume?"
+    ],
+    "colors": {
+      "#101010": 1,
+      "#FFFFFF": 3
+    }
+  },
+  "2609:30967": {
+    "name": "2.0 - Getting  Started",
+    "nodeTypes": {
+      "BOOLEAN_OPERATION": 1,
+      "FRAME": 1,
+      "INSTANCE": 3,
+      "SLOT": 1,
+      "TEXT": 1,
+      "VECTOR": 7
+    },
+    "texts": [
+      "Getting \nStarted"
+    ],
+    "colors": {
+      "#101010": 7,
+      "#FFFFFF": 3
+    }
+  },
+  "2609:30973": {
+    "name": "3.0 - Resources",
+    "nodeTypes": {
+      "BOOLEAN_OPERATION": 1,
+      "FRAME": 1,
+      "INSTANCE": 3,
+      "SLOT": 1,
+      "TEXT": 1,
+      "VECTOR": 7
+    },
+    "texts": [
+      "Resources"
+    ],
+    "colors": {
+      "#101010": 7,
+      "#FFFFFF": 3
+    }
+  },
+  "2609:30979": {
+    "name": "4.0 - Support",
+    "nodeTypes": {
+      "BOOLEAN_OPERATION": 1,
+      "FRAME": 1,
+      "INSTANCE": 3,
+      "SLOT": 1,
+      "TEXT": 1,
+      "VECTOR": 7
+    },
+    "texts": [
+      "Support"
+    ],
+    "colors": {
+      "#101010": 7,
+      "#FFFFFF": 3
+    }
+  },
+  "2609:30985": {
+    "name": "5.0 - Next Steps",
+    "nodeTypes": {
+      "BOOLEAN_OPERATION": 1,
+      "FRAME": 1,
+      "INSTANCE": 3,
+      "SLOT": 1,
+      "TEXT": 1,
+      "VECTOR": 7
+    },
+    "texts": [
+      "Next\nSteps"
+    ],
+    "colors": {
+      "#101010": 7,
+      "#FFFFFF": 3
+    }
+  },
+  "2609:30991": {
+    "name": "0.1 - Content",
+    "nodeTypes": {
+      "FRAME": 1,
+      "GROUP": 2,
+      "TEXT": 2,
+      "VECTOR": 432
+    },
+    "texts": [
+      "Contents",
+      "What is Relume?\nGetting Started\nResources\nSupport\nNext Steps"
+    ],
+    "colors": {
+      "#00B8ED": 144,
+      "#101010": 1,
+      "#4EDBF5": 144,
+      "#8A8A8A": 1,
+      "#D0FFFF": 144,
+      "#F1F0EE": 1
+    }
+  },
+  "2609:31429": {
+    "name": "1.1 - About",
+    "nodeTypes": {
+      "BOOLEAN_OPERATION": 1,
+      "FRAME": 80,
+      "GROUP": 25,
+      "INSTANCE": 48,
+      "RECTANGLE": 59,
+      "SLOT": 2,
+      "TEXT": 34,
+      "VECTOR": 52
+    },
+    "texts": [
+      "What is Relume?",
+      "The AI does the work. \nYou make the calls.",
+      "Relume is an AI-powered platform for building and growing marketing websites.\n\nTrusted by 1M+ freelancers and agencies, and built on the component system behind 2 million websites.",
+      "Brief in. Site out.",
+      "Turn one brief into a sitemap, wireframe, and finished design.",
+      "1000+ components",
+      "A library of human-made components covering every section.",
+      "Export anywhere",
+      "Export to Figma, Webflow, React, or straight into your AI tools.",
+      "Grow with ‘Publish’",
+      "Or publish directly on Relume, then keep growing it with AI agents.",
+      "NEW",
+      "Maisons",
+      "Share",
+      "Publish Site",
+      "Brief",
+      "Sitemap",
+      "Wireframe",
+      "Design",
+      "Site",
+      "Library",
+      "Style",
+      "Home",
+      "MAISONS",
+      "Saving",
+      "Spending",
+      "Travel",
+      "Offerings",
+      "Register interest",
+      "We built around the neighbours",
+      "Thirty-two limestone residences on the Bondi headland. Full-floor plans, private terraces, ocean at every aspect. Built low, built quiet, and set back from what was already here",
+      "Register interest",
+      "View residences",
+      "Love this new treatment"
+    ],
+    "colors": {
+      "#00B8ED": 2,
+      "#00DC11": 1,
+      "#101010": 37,
+      "#161616": 2,
+      "#1D1710": 2,
+      "#34002F": 1,
+      "#343434": 16,
+      "#7C2DFF": 1,
+      "#8A8A8A": 4,
+      "#98EAFD": 1,
+      "#F1F0EE": 58,
+      "#FF00F4": 2,
+      "#FF79FF": 1,
+      "#FFAAFF": 5,
+      "#FFDC00": 1,
+      "#FFFFFF": 17
+    }
+  },
+  "2609:31587": {
+    "name": "1.2 - Sitemap",
+    "nodeTypes": {
+      "FRAME": 27,
+      "GROUP": 14,
+      "INSTANCE": 46,
+      "LINE": 2,
+      "RECTANGLE": 56,
+      "SLOT": 2,
+      "TEXT": 17,
+      "VECTOR": 35
+    },
+    "texts": [
+      "What is Relume?",
+      "Brief to sitemap",
+      "Give Relume a prompt, a brief, notes from a call, anything you’ve got and it maps out every page and section based on your needs. \n\nReady for you to approve, adjust, or rebuild.",
+      "Stuck on your prompt?",
+      "The ChatGPT-Powered Prompt Builder helps you draft one. Give it a try → ",
+      "Home",
+      "Nav",
+      "Hero Header",
+      "Our Programs",
+      "Timetable",
+      "Studio Gallery",
+      "Client Testimonial",
+      "Download the App",
+      "Footer",
+      "Website Brief",
+      "Brandbook.pdf",
+      "My client needs a site for their Yoga brand."
+    ],
+    "colors": {
+      "#101010": 29,
+      "#161616": 9,
+      "#34002F": 1,
+      "#343434": 2,
+      "#98EAFD": 1,
+      "#F1F0EE": 59,
+      "#FEFEFE": 3,
+      "#FF00F4": 2,
+      "#FF4848": 1,
+      "#FF79FF": 1,
+      "#FFD7FF": 1,
+      "#FFFFFF": 8
+    }
+  },
+  "2609:31647": {
+    "name": "2.1 - Getting started",
+    "nodeTypes": {
+      "FRAME": 28,
+      "INSTANCE": 12,
+      "RECTANGLE": 57,
+      "SLOT": 4,
+      "TEXT": 12,
+      "VECTOR": 3
+    },
+    "texts": [
+      "Getting Started",
+      "How You Might Have Gotten Here",
+      "Relume",
+      "You used \"Export to Figma\" on Relume to bring your sitemap, wireframe, or design into Figma.",
+      "Next: Step 1 ",
+      "Figma Community",
+      "Or you found the Relume Figma Kit on the Figma Community: 1,000+ components and wireframes, ready to use.",
+      "Relume's components",
+      "Fastest option",
+      "Manually assembling components in Figma is possible, but it’s much slower than using Site Builder.",
+      "Relume export",
+      "Figma Community"
+    ],
+    "colors": {
+      "#101010": 10,
+      "#34002F": 1,
+      "#343434": 1,
+      "#8A8A8A": 2,
+      "#98EAFD": 1,
+      "#F1F0EE": 58,
+      "#FF00F4": 1,
+      "#FF79FF": 1,
+      "#FFAAFF": 2,
+      "#FFD7FF": 2
+    }
+  },
+  "2609:31692": {
+    "name": "3.1 - Resources",
+    "nodeTypes": {
+      "BOOLEAN_OPERATION": 24,
+      "FRAME": 212,
+      "GROUP": 18,
+      "INSTANCE": 57,
+      "LINE": 2,
+      "RECTANGLE": 56,
+      "SLOT": 4,
+      "TEXT": 78,
+      "VECTOR": 88
+    },
+    "texts": [
+      "Resources",
+      "Everything you need to learn Relume",
+      "Guides, videos, and FAQs for using Relume, whether you're just getting started or want to go deeper on a specific feature.",
+      "Go to Relume Resources",
+      "Resources",
+      "Join Our Community",
+      "Get Support",
+      "Resources",
+      "Search",
+      "⌘K",
+      "Home",
+      "Site Builder",
+      "Figma Library",
+      "Webflow Library",
+      "FAQs",
+      "Account/billing Issues",
+      "Community",
+      "Project dashboard",
+      "Site Builder",
+      "Getting Started",
+      "Getting Started with Relume",
+      "A short and snappy video series giving you all the tips and tricks to get up and running with Relume in the shortest amount of time possible.",
+      "Start series",
+      "13 Videos",
+      "4h 22m",
+      "In This Series",
+      "1.",
+      "How to build a sitemap with AI",
+      "4m",
+      "2.",
+      "How to prompt like a pro",
+      "4m",
+      "3.",
+      "How to build a wireframe with AI",
+      "4m",
+      "4.",
+      "How to wireframe like a pro",
+      "4m",
+      "5.",
+      "Essential Tools with Relume",
+      "4m",
+      "6.",
+      "Customizing the Figma style guide",
+      "4m",
+      "7.",
+      "How to import into Figma",
+      "4m",
+      "8.",
+      "Customizing the Webflow style guide",
+      "4m",
+      "9.",
+      "Working with Finsweet Tools",
+      "4m",
+      "10.",
+      "How to use the Relume Webflow Library",
+      "4m",
+      "11.",
+      "How to import into Figma",
+      "4m",
+      "12.",
+      "How to import to Webflow",
+      "4m",
+      "13.",
+      "How to import into Figma",
+      "4m",
+      "Related",
+      "View All",
+      "A Practical Guide to Making Websites with Relume",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.",
+      "Watch",
+      "4m",
+      "Finsweet Attributes",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.",
+      "Watch",
+      "A Practical Guide to Making Websites with Relume",
+      "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique.",
+      "Watch",
+      "4m"
+    ],
+    "colors": {
+      "#000000": 10,
+      "#040402": 2,
+      "#0ACF83": 1,
+      "#101010": 29,
+      "#156DF6": 1,
+      "#161616": 13,
+      "#1ABCFE": 1,
+      "#222222": 14,
+      "#34002F": 1,
+      "#343434": 30,
+      "#444444": 9,
+      "#4950F5": 3,
+      "#6248FF": 1,
+      "#686868": 2,
+      "#8A8A8A": 13,
+      "#93DCFB": 6,
+      "#98EAFD": 1,
+      "#A259FF": 1,
+      "#CCCCCC": 1,
+      "#D8D6D3": 3,
+      "#E4E2DF": 1,
+      "#F1F0EE": 62,
+      "#F24E1E": 1,
+      "#FF00F4": 1,
+      "#FF7262": 1,
+      "#FF79FF": 1,
+      "#FF8A48": 6,
+      "#FFFFFF": 30
+    }
+  },
+  "2609:33009": {
+    "name": "4.1 - Support",
+    "nodeTypes": {
+      "FRAME": 24,
+      "GROUP": 8,
+      "INSTANCE": 14,
+      "RECTANGLE": 57,
+      "SLOT": 2,
+      "TEXT": 10,
+      "VECTOR": 20
+    },
+    "texts": [
+      "Support",
+      "Find your people",
+      "Get fast support from our team, connect with other expert designers, and ask questions as they come up.",
+      "Join Relume Slack Community",
+      "Meet expert designers",
+      "Learn from others building the same way you are.",
+      "Talk to our team",
+      "Get real answers from the people who build Relume.",
+      "Find your next gig",
+      "Freelance and agency opportunities, shared by the community."
+    ],
+    "colors": {
+      "#101010": 13,
+      "#161616": 1,
+      "#2EB67D": 2,
+      "#343434": 1,
+      "#36C5F0": 2,
+      "#8A8A8A": 3,
+      "#98EAFD": 1,
+      "#E01E5A": 2,
+      "#ECB22E": 2,
+      "#F1F0EE": 57,
+      "#FF00F4": 1,
+      "#FF79FF": 1
+    }
+  }
+}
