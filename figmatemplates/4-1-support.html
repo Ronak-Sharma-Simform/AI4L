@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>4.1 - Support</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#F1F0EE;font-family:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.page{position:relative;width:1600px;height:900px;overflow:hidden;background:#F1F0EE}
+.left{position:absolute;left:0;top:0;width:677px;height:900px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:64px}
+.content{width:549px;display:flex;flex-direction:column;gap:24px}
+.brand-icon{width:32px;height:32px;border-radius:8px;background:#FF79FF;display:flex;flex-direction:row;justify-content:center;align-items:center;padding:4px}
+.brand-icon-slot{width:24px;height:24px;display:flex;flex-direction:row;justify-content:center;align-items:center;gap:6.96px}
+.brand-icon-vector{width:21.08px;height:24px;background:#34002F}
+.block{width:549px;display:flex;flex-direction:column;gap:16px}
+.eyebrow{width:549px;font-family:"Geist Mono",ui-monospace,Menlo,Consolas,monospace;font-size:17px;font-weight:500;line-height:20px;letter-spacing:-0.34px;text-transform:uppercase;color:#FF00F4}
+.heading{width:549px;font-size:48px;font-weight:400;line-height:57.6px;letter-spacing:-1.44px;color:#101010}
+.body{width:510px;font-size:20px;font-weight:400;line-height:28px;letter-spacing:-0.2px;color:#343434}
+.link-row{width:368px;height:42px;display:flex;flex-direction:row;justify-content:center;align-items:flex-end;gap:10px;padding:8px 0}
+.link-row-inner{width:368px;height:26px;display:flex;flex-direction:row;gap:8px}
+.slack-icon{width:24px;height:26px;padding:2px 0 0;display:flex;flex-direction:column;align-items:center}
+.slack-logo{position:relative;width:24px;height:24px}
+.slack-g1{position:absolute;left:0;top:11.06px;width:9.94px;height:9.94px}
+.slack-g1a{position:absolute;left:0;top:0;width:4.41px;height:4.41px;border-radius:50%;background:#E01E5A}
+.slack-g1b{position:absolute;left:5.52px;top:0;width:4.41px;height:9.94px;background:#E01E5A}
+.slack-g2{position:absolute;left:0;top:0;width:9.94px;height:9.94px}
+.slack-g2a{position:absolute;left:5.52px;top:0;width:4.41px;height:4.41px;border-radius:50%;background:#36C5F0}
+.slack-g2b{position:absolute;left:0;top:5.52px;width:9.94px;height:4.41px;background:#36C5F0}
+.slack-g3{position:absolute;left:11.06px;top:0;width:9.94px;height:9.94px}
+.slack-g3a{position:absolute;left:5.52px;top:5.52px;width:4.41px;height:4.41px;border-radius:50%;background:#2EB67D}
+.slack-g3b{position:absolute;left:0;top:0;width:4.41px;height:9.94px;background:#2EB67D}
+.slack-g4{position:absolute;left:11.06px;top:11.06px;width:9.94px;height:9.94px}
+.slack-g4a{position:absolute;left:0;top:5.52px;width:4.41px;height:4.41px;border-radius:50%;background:#ECB22E}
+.slack-g4b{position:absolute;left:0;top:0;width:9.94px;height:4.41px;background:#ECB22E}
+.link{width:336px;font-size:18px;font-weight:500;line-height:24px;letter-spacing:0;text-decoration:underline;color:#161616}
+.content-bottom{width:549px;height:332px;display:flex;flex-direction:column;justify-content:flex-end;gap:16px}
+.features{width:549px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+.pillar{width:549px;display:flex;flex-direction:row;gap:8px}
+.pillar-icon{width:26px;height:26px;border-radius:6px;border:1px solid #1B1919;display:flex;flex-direction:row;justify-content:center;align-items:center;gap:10px;padding:4px}
+.pillar-icon-inner{position:relative;width:16px;height:16px}
+.pillar-text{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:4px}
+.pillar-heading{width:515px;font-size:18px;font-weight:500;line-height:24px;letter-spacing:0;color:#101010}
+.pillar-body{width:515px;font-size:16px;font-weight:400;line-height:24px;letter-spacing:0;color:#8A8A8A}
+.ico-1{position:absolute;left:1.73px;top:1.73px;width:12.54px;height:12.54px}
+.ico-1a{position:absolute;left:0;top:0;width:12.54px;height:12.54px;border-radius:50%;border:1.2px solid #101010}
+.ico-1b{position:absolute;left:2.09px;top:1.57px;width:8.36px;height:8.88px;border:1.2px solid #101010}
+.ico-1c{position:absolute;left:8.36px;top:1.57px;width:4.18px;height:2.09px;border:1.2px solid #101010}
+.ico-2{position:absolute;left:0.52px;top:0.52px;width:14.95px;height:14.95px}
+.ico-2a{position:absolute;left:0;top:0;width:14.95px;height:14.95px;border-radius:50%;background:#101010}
+.ico-2b{position:absolute;left:0;top:6.79px;width:14.95px;height:1.37px;background:#101010}
+.ico-2c{position:absolute;left:4.18px;top:0;width:6.6px;height:14.95px;background:#101010}
+.ico-3{position:absolute;left:1.05px;top:1.04px;width:13.91px;height:13.91px}
+.ico-3a{position:absolute;left:1.57px;top:0;width:4.51px;height:4.51px;border-radius:50%;background:#101010}
+.ico-3b{position:absolute;left:0;top:4.7px;width:4.51px;height:4.51px;border-radius:50%;background:#101010}
+.ico-3c{position:absolute;left:9.4px;top:4.7px;width:4.51px;height:4.51px;border-radius:50%;background:#101010}
+.ico-3d{position:absolute;left:7.84px;top:0;width:4.51px;height:4.51px;border-radius:50%;background:#101010}
+.ico-3e{position:absolute;left:3.13px;top:9.4px;width:7.64px;height:4.51px;background:#101010}
+.ico-3f{position:absolute;left:4.7px;top:4.7px;width:4.51px;height:4.51px;border-radius:50%;background:#101010}
+.shots{position:absolute;left:677px;top:0;width:923px;height:900px;overflow:hidden;background:#98EAFD}
+.shot-frame{position:absolute;left:66px;top:0;width:857px;height:900px}
+.shot-image{position:absolute;left:64px;top:64px;width:1921px;height:1050px;border-radius:16px;background:#8A8A8A;border:2px solid #1B1919}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="left">
+<div class="content">
+<div class="brand-icon"><div class="brand-icon-slot"><div class="brand-icon-vector"></div></div></div>
+<div class="block">
+<div class="eyebrow">Support</div>
+<div class="heading">Find your people</div>
+<div class="body">Get fast support from our team, connect with other expert designers, and ask questions as they come up.</div>
+<div class="link-row">
+<div class="link-row-inner">
+<div class="slack-icon"><div class="slack-logo">
+<div class="slack-g1"><div class="slack-g1a"></div><div class="slack-g1b"></div></div>
+<div class="slack-g2"><div class="slack-g2a"></div><div class="slack-g2b"></div></div>
+<div class="slack-g3"><div class="slack-g3a"></div><div class="slack-g3b"></div></div>
+<div class="slack-g4"><div class="slack-g4a"></div><div class="slack-g4b"></div></div>
+</div></div>
+<div class="link">Join Relume Slack Community</div>
+</div>
+</div>
+</div>
+</div>
+<div class="content-bottom">
+<div class="features">
+<div class="pillar">
+<div class="pillar-icon"><div class="pillar-icon-inner"><div class="ico-1"><div class="ico-1a"></div><div class="ico-1b"></div><div class="ico-1c"></div></div></div></div>
+<div class="pillar-text">
+<div class="pillar-heading">Meet expert designers</div>
+<div class="pillar-body">Learn from others building the same way you are.</div>
+</div>
+</div>
+<div class="pillar">
+<div class="pillar-icon"><div class="pillar-icon-inner"><div class="ico-2"><div class="ico-2a"></div><div class="ico-2b"></div><div class="ico-2c"></div></div></div></div>
+<div class="pillar-text">
+<div class="pillar-heading">Talk to our team</div>
+<div class="pillar-body">Get real answers from the people who build Relume.</div>
+</div>
+</div>
+<div class="pillar">
+<div class="pillar-icon"><div class="pillar-icon-inner"><div class="ico-3"><div class="ico-3a"></div><div class="ico-3b"></div><div class="ico-3c"></div><div class="ico-3d"></div><div class="ico-3e"></div><div class="ico-3f"></div></div></div></div>
+<div class="pillar-text">
+<div class="pillar-heading">Find your next gig</div>
+<div class="pillar-body">Freelance and agency opportunities, shared by the community.</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="shots">
+<div class="shot-frame">
+<div class="shot-image"></div>
+</div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>2.1 - Getting started</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#F1F0EE;font-family:"Geist",-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.page{position:relative;width:1600px;height:900px;overflow:hidden;background:#F1F0EE}
+.left{position:absolute;left:0;top:0;width:677px;height:900px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between;gap:10px;padding:64px}
+.content{width:549px;display:flex;flex-direction:column;gap:24px}
+.brand-icon{width:32px;height:32px;border-radius:8px;background:#FF79FF;display:flex;flex-direction:row;justify-content:center;align-items:center;padding:4px}
+.brand-icon-slot{width:24px;height:24px;display:flex;flex-direction:row;justify-content:center;align-items:center;gap:6.96px}
+.brand-icon-vector{width:21.08px;height:24px;background:#34002F}
+.copy{width:549px;display:flex;flex-direction:column;gap:32px}
+.head-block{width:549px;display:flex;flex-direction:column;gap:16px}
+.eyebrow{width:549px;font-family:"Geist Mono",ui-monospace,Menlo,Consolas,monospace;font-size:17px;font-weight:500;line-height:20px;letter-spacing:-0.34px;text-transform:uppercase;color:#FF00F4}
+.heading{width:549px;font-size:48px;font-weight:400;line-height:57.6px;letter-spacing:-1.44px;color:#101010}
+.pillars{width:549px;display:flex;flex-direction:column;gap:20px}
+.pillar{width:549px;height:130px;display:flex;flex-direction:row;gap:8px}
+.pillar-icon{width:32px;height:32px;border-radius:7.38px;border:1.23px solid #1B1919;display:flex;flex-direction:row;justify-content:center;align-items:center;gap:12.31px;padding:4.92px}
+.pillar-icon-inner{position:relative;width:19.69px;height:19.69px}
+.ico-1{position:absolute;left:1.23px;top:0;width:17.23px;height:19.69px;background:#101010}
+.ico-2{position:absolute;left:3.88px;top:1.23px;width:11.93px;height:17.23px;background:#101010}
+.pillar-text{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:4px}
+.pillar-heading{width:509px;font-size:24px;font-weight:400;line-height:33.6px;letter-spacing:-0.48px;color:#101010}
+.pillar-body{width:509px;font-size:18px;font-weight:400;line-height:24px;letter-spacing:0;color:#8A8A8A}
+.link-row{width:509px;height:40px;display:flex;flex-direction:row;justify-content:center;align-items:center;gap:10px;padding:8px 0}
+.link{width:509px;font-size:18px;font-weight:500;line-height:24px;letter-spacing:0;text-decoration:underline;color:#101010}
+.content-bottom{width:549px;height:162px;border-radius:12px;background:#F1F0EE;border:1px solid #1B1919;padding:32px;display:flex;flex-direction:column;justify-content:flex-end;gap:8px}
+.card-heading{width:485px;font-size:24px;font-weight:400;line-height:33.6px;letter-spacing:-0.48px;color:#101010}
+.card-text{width:485px;font-size:20px;font-weight:400;line-height:28px;letter-spacing:-0.2px;color:#343434}
+.shots{position:absolute;left:677px;top:0;width:923px;height:900px;overflow:hidden;background:#98EAFD}
+.shot-frame{position:absolute;left:66px;top:0;width:857px;height:900px}
+.shot-stack{position:absolute;left:120px;top:64px;width:788px;height:772px;display:flex;flex-direction:column;justify-content:space-between;gap:70px}
+.shot-group{width:788px;display:flex;flex-direction:column;gap:12px}
+.shot-tab{width:151.5px;height:32.5px;border-radius:6px;background:#FFD7FF;display:flex;flex-direction:row;justify-content:center;align-items:center;gap:6px;padding:4px 8px 4px 4px}
+.shot-tab-wide{width:178.5px}
+.shot-tab-icon{width:24.5px;height:24.5px;border-radius:4px;background:#FFAAFF;padding:2.25px}
+.shot-tab-label{font-size:16px;font-weight:500;line-height:24px;letter-spacing:0;color:#101010}
+.shot-panel{width:788px;height:320px;border-radius:12px;background:#8A8A8A;border:1px solid #1B1919}
+.shot-panel-photo{position:relative}
+.shot-photo{position:absolute;left:287px;top:64px;width:461px;height:259px;border-radius:8px;background:#8A8A8A}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="left">
+<div class="content">
+<div class="brand-icon"><div class="brand-icon-slot"><div class="brand-icon-vector"></div></div></div>
+<div class="copy">
+<div class="head-block">
+<div class="eyebrow">Getting Started</div>
+<div class="heading">How You Might Have Gotten Here</div>
+</div>
+<div class="pillars">
+<div class="pillar">
+<div class="pillar-icon"><div class="pillar-icon-inner"><div class="ico-1"></div></div></div>
+<div class="pillar-text">
+<div class="pillar-heading">Relume</div>
+<div class="pillar-body">You used "Export to Figma" on Relume to bring your sitemap, wireframe, or design into Figma.</div>
+<div class="link-row"><div class="link">Next: Step 1 </div></div>
+</div>
+</div>
+<div class="pillar">
+<div class="pillar-icon"><div class="pillar-icon-inner"><div class="ico-2"></div></div></div>
+<div class="pillar-text">
+<div class="pillar-heading">Figma Community</div>
+<div class="pillar-body">Or you found the Relume Figma Kit on the Figma Community: 1,000+ components and wireframes, ready to use.</div>
+<div class="link-row"><div class="link">Relume's components</div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="content-bottom">
+<div class="card-heading">Fastest option</div>
+<div class="card-text">Manually assembling components in Figma is possible, but it’s much slower than using Site Builder.</div>
+</div>
+</div>
+<div class="shots">
+<div class="shot-frame">
+<div class="shot-stack">
+<div class="shot-group">
+<div class="shot-tab"><div class="shot-tab-icon"></div><div class="shot-tab-label">Relume export</div></div>
+<div class="shot-panel"></div>
+</div>
+<div class="shot-group">
+<div class="shot-tab shot-tab-wide"><div class="shot-tab-icon"></div><div class="shot-tab-label">Figma Community</div></div>
+<div class="shot-panel shot-panel-photo"><div class="shot-photo"></div></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
